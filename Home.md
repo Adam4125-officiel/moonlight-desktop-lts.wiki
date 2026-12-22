@@ -6,8 +6,7 @@ the game streaming client. With it, you play games that run on another PC.
 It is **not affiliated with or endorsed by** the Moonlight, Sunshine, Apollo or Artemis projects. **Do not report
 problems with this build to Moonlight, Apollo or Sunshine.** Report them [here](#report-a-problem).
 
-> **Only a test version is out so far** (`1.0.0-rc.1`, a release candidate). It passed automatic checks, but it has not been
-> tested by hand yet. You find it on the
+> **Only test versions are out so far** (release candidates, such as `1.0.0-rc.2`). You find them on the
 > [Releases page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/releases).
 
 ## Pages
@@ -15,6 +14,7 @@ problems with this build to Moonlight, Apollo or Sunshine.** Report them [here](
 - [Install](Install): requirements, installer or portable version, uninstalling
 - [Updating](Updating): how the app updates itself
 - [Pairing and first stream](Pairing-and-First-Stream): connect to your gaming PC
+- [Apollo features](Apollo-Features): virtual display, server commands, one-time PIN pairing, clipboard sync
 - [Troubleshooting](Troubleshooting): updates, connection, logs, Windows warnings
 
 ## Report a problem
