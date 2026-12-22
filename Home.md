@@ -14,6 +14,7 @@ problems with this build to Moonlight, Apollo or Sunshine.** Report them [here](
 - [Install](Install): requirements, installer or portable version, uninstalling
 - [Updating](Updating): how the app updates itself
 - [Pairing and first stream](Pairing-and-First-Stream): connect to your gaming PC
+- [Shortcuts](Shortcuts): leave a stream, free the mouse, controller buttons
 - [Apollo features](Apollo-Features): virtual display, server commands, one-time PIN pairing, clipboard sync
 - [Troubleshooting](Troubleshooting): updates, connection, logs, Windows warnings
 

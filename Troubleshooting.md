@@ -2,6 +2,7 @@
 
 - [Update problems](#update-problems)
 - [Connection and pairing](#connection-and-pairing)
+- [While streaming](#while-streaming)
 - [Where are the logs?](#where-are-the-logs)
 - [Administrator prompt](#administrator-prompt)
 - [Smart App Control](#smart-app-control)
@@ -58,6 +59,12 @@ missing permission says **Permission denied**.
 **"No video received from host."** Check the firewall and port forwarding for the ports named in the message.
 
 **The stream stutters.** Lower the **Video bitrate** in **Settings**, or use a faster connection (a network cable is best).
+
+## While streaming
+
+**The mouse is stuck in the window.** Press **Ctrl+Alt+Shift+Z**. Click inside the picture to take the mouse back.
+
+Other keys and controller buttons are in [Shortcuts](Shortcuts).
 
 ## Where are the logs?
 

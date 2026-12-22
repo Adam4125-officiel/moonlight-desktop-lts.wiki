@@ -54,7 +54,9 @@ To change **Resolution and FPS** or **Video bitrate**, open **Settings** in the 
 
 - Keyboard: press **Ctrl+Alt+Shift+Q**.
 - Gamepad: press **Start+Select+L1+R1** together.
-- To only free your mouse and keyboard without leaving, press **Ctrl+Alt+Shift+Z**.
+- To only free your mouse without leaving, press **Ctrl+Alt+Shift+Z**.
+
+All of them are in [Shortcuts](Shortcuts).
 
 The game or app **keeps running on the gaming PC**, so you can resume it. To close it, right-click it in the app and
 choose **Quit Game**. If you want this every time, turn on **Quit app on host PC after ending stream** in **Settings**.
