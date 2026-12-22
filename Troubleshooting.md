@@ -20,7 +20,7 @@ Click **Try again**, or **Close**.
 | The update was cancelled, because administrator rights were not given. | Try again and click **Yes** in the Windows prompt. |
 | The installer could not be started. | Restart your PC and try again. |
 | The installer stopped right after it was started. | Check the version you have. If it is the old one, restart your PC and try again. |
-| Updates can't be installed while streaming. | End the stream first. |
+| Updates can't be installed while streaming. | [Leave the stream](Pairing-and-First-Stream#leave-the-stream) first. |
 | Another copy of Moonlight is running, maybe in another user account. | Close it. If other people are signed in on this PC, ask them to sign out. |
 
 **No update button.**
@@ -57,7 +57,7 @@ missing permission says **Permission denied**.
 
 **"No video received from host."** Check the firewall and port forwarding for the ports named in the message.
 
-**The stream stutters.** Lower the **video bitrate** in **Settings**, or use a faster connection (a network cable is best).
+**The stream stutters.** Lower the **Video bitrate** in **Settings**, or use a faster connection (a network cable is best).
 
 ## Where are the logs?
 
@@ -83,7 +83,7 @@ If you do not have an administrator password, ask the person who manages the PC,
 ## Smart App Control
 
 Smart App Control is a Windows 11 security feature. **It may block the installer**, because the installer is not signed.
-It may also block the portable version. Unlike the SmartScreen warning, it does not offer **Run anyway** for one file.
+It may also block the portable version. Windows has no way to allow a single blocked app.
 
-You can see its setting in **Windows Security > App & browser control > Smart App Control settings**. Turning it off
+You find its setting in the **Windows Security** app, under **App & browser control**. Turning it off
 lowers the protection of your whole PC, so think carefully first. If you do not want to, use official Moonlight instead.

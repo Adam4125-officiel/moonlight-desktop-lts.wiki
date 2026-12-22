@@ -8,7 +8,7 @@
 ## Download
 
 Get the files from the [Releases page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/releases) of this
-project. No release is published yet.
+project.
 
 | File | What it is |
 |---|---|
@@ -81,7 +81,8 @@ In Windows, look for the name **Moonlight Desktop LTS**.
 
 ## Uninstall
 
-**Installer version:** open Windows **Settings > Apps > Installed apps**, find **Moonlight Desktop LTS** and choose
+**Installer version:** open Windows **Settings > Apps > Installed apps**
+(on Windows 10: **Apps & features**), find **Moonlight Desktop LTS** and choose
 **Uninstall**.
 
 This also removes **this app's settings and pairings**. It does not remove official Moonlight's. Old log files stay in
