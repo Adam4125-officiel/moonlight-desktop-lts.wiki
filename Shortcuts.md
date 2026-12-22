@@ -27,7 +27,7 @@ Leaving keeps the game **running on the gaming PC** (the "host"), unless you tur
 
 | You want to | Keys | Notes |
 |---|---|---|
-| Free the mouse, or take it back | Ctrl+Alt+Shift+Z | You can also click inside the picture to take it back. While the stream window is in front, typing still goes to the host. |
+| Free the mouse, or take it back | Ctrl+Alt+Shift+Z | You can also click inside the picture to take it back. Alt+Tab and the Windows key work on this PC again. While the stream window is in front, normal typing still goes to the host. |
 | Switch between game mouse and desktop mouse | Ctrl+Alt+Shift+M | Desktop mouse suits menus and the Windows desktop. Same as the setting **Optimize mouse for remote desktop instead of games**. |
 | Show or hide this PC's mouse pointer | Ctrl+Alt+Shift+C | Desktop mouse only. |
 | Keep the mouse inside the picture, or let it leave | Ctrl+Alt+Shift+L | Desktop mouse only. |
@@ -88,7 +88,7 @@ host needs to allow your keyboard.
 
 | You want to | Keys | Notes |
 |---|---|---|
-| See another monitor of the host | Ctrl+Alt+Shift+F1 to F12 | F1 is the first monitor, F2 the second, and so on. |
+| See another monitor of the host | Ctrl+Alt+Shift+F1 to F12 | F1 is the first monitor, F2 the second, and so on. A number that is too high shows the last monitor. |
 | Show or hide the mouse pointer in the picture | Ctrl+Alt+Shift+N | |
 
 **Emergency stop.** Apollo LTS on Windows has an emergency shortcut, **off by default**. It works **only on the
