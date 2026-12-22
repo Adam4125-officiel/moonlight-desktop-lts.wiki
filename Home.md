@@ -6,7 +6,8 @@ the game streaming client. With it, you play games that run on another PC.
 It is **not affiliated with or endorsed by** the Moonlight, Sunshine, Apollo or Artemis projects. **Do not report
 problems with this build to Moonlight, Apollo or Sunshine.** Report them [here](#report-a-problem).
 
-> **The first release is not published yet.** When it is, you will find it on the
+> **Only a test version is out so far** (`1.0.0-rc.1`, a release candidate). It passed automatic checks, but it has not been
+> tested by hand yet. You find it on the
 > [Releases page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/releases).
 
 ## Pages
