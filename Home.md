@@ -22,13 +22,8 @@ problems with this build to Moonlight, Apollo or Sunshine.** Report them [here](
 2. Open the [Issues page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/issues) of this project. You need
    a GitHub account.
 3. Click **New issue**, then choose **Bug report**.
-4. The form still has the text of official Moonlight. Delete it. **Ignore its links to Moonlight's guide and Discord.**
-5. Write what you did, what you expected and what happened. Add your app version, your Windows version, and your host
-   software (Apollo LTS, Apollo or Sunshine) with its version.
-6. Attach the log file. Its name starts with `MoonlightLTS-`. The form mentions another name: ignore that.
-
-The **Help** and **Discord** buttons inside the app also lead to official Moonlight. Do not ask for help with this build
-there.
+4. Fill in the form: what you did, what you expected, what happened, and the versions it asks for.
+5. Attach the log file. Its name starts with `MoonlightLTS-`.
 
 ### Remove personal data first
 
