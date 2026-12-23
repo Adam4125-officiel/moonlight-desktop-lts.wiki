@@ -39,7 +39,8 @@ If it does not work, see [Update problems](Troubleshooting#update-problems).
 
 ## Stable and RC versions
 
-A version such as `1.0.0` is **stable**. A version such as `1.0.0-rc.1` is an **RC** (release candidate), a test version.
+`1.0.0` is **stable** and the recommended version. A version such as `1.0.0-rc.1` is an **RC** (release candidate), a test
+version. If you have an RC, the app offers you `1.0.0`.
 
 - With a stable version, the app only offers stable versions.
 - With an RC, the app offers newer RCs and stable versions.

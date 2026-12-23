@@ -1,7 +1,5 @@
 # Apollo features
 
-> New in `1.0.0-rc.2`, a test version. Server commands have not been tried by hand yet.
-
 These features work with an **Apollo** or **Apollo LTS** host only. With Sunshine, the app behaves like Moonlight.
 
 ## Permissions

@@ -10,6 +10,8 @@
 Get the files from the [Releases page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/releases) of this
 project.
 
+**Choose `1.0.0`, the recommended version.** Versions with `-rc` in their name are test versions.
+
 | File | What it is |
 |---|---|
 | `MoonlightDesktopLTS-Setup-<version>.exe` | Installer. Works on x64 and ARM64 PCs. **Choose this if you are not sure.** |
