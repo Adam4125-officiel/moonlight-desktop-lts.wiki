@@ -48,10 +48,12 @@ view streams. So if you paired another app or device before, do this once:
 1. Select your gaming PC in the app.
 2. Select an app or game, for example your desktop.
 
-To change **Resolution and FPS** or **Video bitrate**, open **Settings** in the toolbar.
+To change **Resolution and FPS** or **Video bitrate**, open **Settings** in the toolbar. On a slow or metered
+connection, see [Lower bitrate](Troubleshooting#lower-bitrate).
 
 ## Leave the stream
 
+- Menu: press **Ctrl+Alt+Shift+O** (the letter O) or **Select+L1+R1+Y**, then choose **Disconnect**.
 - Keyboard: press **Ctrl+Alt+Shift+Q**.
 - Gamepad: press **Start+Select+L1+R1** together.
 - To free your mouse (and Alt+Tab) without leaving, press **Ctrl+Alt+Shift+Z**.

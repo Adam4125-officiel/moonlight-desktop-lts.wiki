@@ -1,6 +1,6 @@
 # Apollo features
 
-> New in `1.0.0-rc.2`, a test version. These features have not been tried by hand yet.
+> New in `1.0.0-rc.2`, a test version. Server commands have not been tried by hand yet.
 
 These features work with an **Apollo** or **Apollo LTS** host only. With Sunshine, the app behaves like Moonlight.
 
@@ -37,11 +37,13 @@ virtual displays or its driver is not ready, you get a warning and the settings 
 Run commands that were set up on the host, from inside a stream.
 
 1. On the host's web page, set up **Server Commands** in the configuration.
-2. In a stream, press **Ctrl+Alt+Shift+R**. A list appears at the top right.
-3. Press **1** to **9** to run a command. **PgUp** and **PgDn** change page. **Esc** or the same shortcut closes the list.
+2. In a stream, open the [menu](Shortcuts#the-menu) and choose **Server commands...**. On a keyboard,
+   **Ctrl+Alt+Shift+R** opens that page directly.
+3. Choose a command: press its number, or select it and press **Enter** (**A** on a controller). Long lists have more
+   pages: use **Left** and **Right**. **Esc** (**B**) goes back or closes.
 
-The app says **Command sent**. The host does not say whether the command worked. There is no gamepad shortcut. The
-shortcut exists only when the app knows the host is Apollo; otherwise the keys go to the host.
+The app says **Command sent**. The host does not say whether the command worked. **Ctrl+Alt+Shift+R** works only when
+the app knows the host is Apollo; otherwise the keys go to the host.
 
 **If the permission is missing:** the app says **This device may not run server commands on the PC**.
 

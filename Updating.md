@@ -8,9 +8,13 @@ during a stream. It does not check when you start it from the command line.
 When there is a new version, an **update button** appears in the toolbar. Its tip says
 **Update available for Moonlight: Version ...**. Nothing is downloaded or installed until you say so.
 
-If a check fails, the app says nothing. No button does not always mean you have the latest version. To be sure, compare
-your version (shown when you open **Settings**) with the
-[Releases page](https://github.com/Adam4125-officiel/moonlight-desktop-lts/releases).
+If an automatic check fails, the app says nothing. No button does not always mean you have the latest version.
+
+## Check now
+
+Open **Settings** and click **Check for updates**. The app says whether it is up to date, whether there is a new
+version, or that the check failed. When there is a new version, the button becomes **Show update**. This also works with
+the portable version. You can't check during a stream.
 
 ## Update (installer version)
 
@@ -24,7 +28,10 @@ your version (shown when you open **Settings**) with the
 6. Windows asks for administrator rights. It shows **Unknown publisher**
    ([why](Install#the-unknown-publisher-warning)). Click **Yes**.
 7. The app closes and the installer shows its progress.
-8. When the installer is finished, **open the app again yourself**.
+8. When the installer is finished, Moonlight **starts again by itself**. If it doesn't, open it yourself.
+
+This automatic start works for updates that you start from `1.0.0-rc.3` or later. When you update **to** `1.0.0-rc.3`
+from an older version, open the app yourself once.
 
 Your settings, pairings and install folder are kept. **Cover images are downloaded again** the next time you use the app.
 

@@ -26,7 +26,7 @@ Click **Try again**, or **Close**.
 
 **No update button.**
 
-- The check may have failed. It does not show an error. Restart the app.
+- An automatic check does not show errors. Open **Settings** and click **Check for updates** to see what happens.
 - On a network that needs a proxy, the app cannot update.
 - A stable version is not offered RC versions ([more](Updating#stable-and-rc-versions)).
 
@@ -59,10 +59,25 @@ missing permission says **Permission denied**.
 **"No video received from host."** Check the firewall and port forwarding for the ports named in the message.
 
 **The stream stutters.** Lower the **Video bitrate** in **Settings**, or use a faster connection (a network cable is best).
+You can also use [Lower bitrate](#lower-bitrate).
+
+### Lower bitrate
+
+This uses less data, at a lower picture quality. It is in **Settings**, below **Video bitrate**.
+
+- **Never** (default): the app always uses your video bitrate.
+- **On metered connections**: lower only when Windows marks your connection as metered. The app checks when the stream
+  starts, and tells you.
+- **Always (slow network)**: lower for every stream.
+
+The lower value is a quarter of your video bitrate, unless you move the second slider. It is never higher than your
+video bitrate.
 
 ## While streaming
 
-**The mouse is stuck in the window.** Press **Ctrl+Alt+Shift+Z**. Click inside the picture to take the mouse back.
+**The mouse is stuck in the window.** Press **Ctrl+Alt+Shift+Z**, or choose **Free the mouse** in the
+[menu](Shortcuts#the-menu). Click inside the picture to take the mouse back. In game mouse mode, leaving full screen with
+**Ctrl+Alt+Shift+X** frees it too.
 
 Other keys and controller buttons are in [Shortcuts](Shortcuts).
 

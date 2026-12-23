@@ -7,19 +7,86 @@ These work **while you are streaming**. Click the stream window first. For keybo
 
 | You want to | Keyboard | Controller |
 |---|---|---|
-| Leave the stream (**remember this one**) | **Ctrl+Alt+Shift+Q** | **Start+Select+L1+R1** |
+| Open the menu (**remember this one**) | **Ctrl+Alt+Shift+O** (the letter O) | **Select+L1+R1+Y** |
+| Leave the stream | **Ctrl+Alt+Shift+Q** | **Start+Select+L1+R1** |
 | Free the mouse | **Ctrl+Alt+Shift+Z** | |
-| Leave full screen | **Ctrl+Alt+Shift+X**, then **Ctrl+Alt+Shift+Z** if you need the mouse | |
+| Leave full screen (also frees a trapped mouse) | **Ctrl+Alt+Shift+X** | |
 
 Leaving keeps the game **running on the gaming PC** (the "host"), unless you turned on
 **Quit app on host PC after ending stream** in **Settings**.
 
+## The menu
+
+The menu has what you need, so you don't have to remember the rest.
+
+| To | Keyboard | Controller |
+|---|---|---|
+| Open or close it | Ctrl+Alt+Shift+O | Select+L1+R1+Y |
+| Move | Up and Down arrows | D-pad or left stick, up and down |
+| Choose | Enter, or the number in front of the line (if it has one) | A |
+| Change page (long lists) | Left and Right arrows, or PgUp and PgDn | D-pad or left stick, left and right |
+| Go back or close | Esc | B |
+
+While the menu is open, the game gets no keys and no controller input. The **mouse still works** in the game. The menu
+closes if you switch to another window. Number keys work without Shift, also on AZERTY.
+
+The numbers depend on which entries you see, so read them on screen. **Resume**, **Minimize**, **Disconnect** and
+**Quit the game on the PC...** have no number.
+
+### Entries
+
+You only see what works with your host and settings.
+
+| Entry | What it does |
+|---|---|
+| Resume | Closes the menu. |
+| Free the mouse / Capture the mouse | Frees the mouse and system keys like Alt+Tab, or takes them back. |
+| Monitor... | Shows another monitor of the host. You see monitor names with a newer Apollo LTS, otherwise Monitor 1 to 4. |
+| Server commands... | Runs a command set up on an Apollo host. |
+| Send clipboard to the PC | Copies your text to the host. |
+| Get clipboard from the PC | Copies the host's text to this PC. |
+| Send keys... | Presses keys on the host: Esc, Alt+F4, Alt+Enter, Windows key, Win+D, Win+G, Ctrl+Shift+Esc, Shift+Tab, F11. |
+| Show statistics / Hide statistics | Shows or hides frame rate and delay. |
+| Mouse mode: use desktop / use game | Switches between game mouse and desktop mouse. |
+| Show in a window / Full screen | Changes the window. |
+| Minimize | Hides the stream window. It has no number. |
+| More... | Opens the entries below. |
+| Disconnect | Leaves the stream. It says **Disconnect and quit game** if your settings quit the game. |
+| Quit the game on the PC... | Asks first (**No, go back** or **Yes, quit it**), then closes the game and leaves. Unsaved progress can be lost. |
+
+Under **More...**:
+
+| Entry | What it does |
+|---|---|
+| Type the clipboard text | Types this PC's copied text on the host. |
+| Show or hide the cursor | Desktop mouse only. |
+| Keep the mouse inside / Let the mouse leave | Desktop mouse only. |
+| Send system keys / Keep system keys here | Where Alt+Tab, the Windows key and similar go. |
+| Disconnect and close Moonlight (game keeps running) | Leaves the stream and closes the app. |
+
+Some entries are missing when:
+
+- **Monitor...**, **Send keys...**, **Type the clipboard text**: the host does not allow your keyboard.
+- **Server commands...**: not an Apollo host, no commands, or no **Server Command** permission.
+- **Clipboard** entries: **Sync clipboard text with the host** is off, or the permission is missing.
+- **Quit the game on the PC...**: this device may not **Launch Apps**.
+
+## Other monitors of the host
+
+Open the menu and choose **Monitor...**.
+
+- You see the monitors' **names** only with **Apollo LTS 1.2.0 or newer** on the host (for now, that is the test
+  version `1.2.0-rc.1`). With other Apollo and Sunshine hosts you see **Monitor 1** to **Monitor 4**. They work too.
+- The mouse moves to the new monitor with you. To stop that, turn off
+  **Move the mouse to the new screen when switching monitors** in **Settings**.
+
 ## Keyboard
 
-### Leave
+### Menu and leaving
 
 | You want to | Keys | Notes |
 |---|---|---|
+| Open or close the menu | Ctrl+Alt+Shift+O | |
 | Leave the stream | Ctrl+Alt+Shift+Q | The game keeps running, unless the setting above is on. |
 | Close the game **and** Moonlight | Ctrl+Alt+Shift+E | Unsaved progress in the game can be lost. |
 
@@ -36,7 +103,7 @@ Leaving keeps the game **running on the gaming PC** (the "host"), unless you tur
 
 | You want to | Keys | Notes |
 |---|---|---|
-| Go to full screen, or back to a window | Ctrl+Alt+Shift+X | It does not free the mouse. |
+| Go to full screen, or back to a window | Ctrl+Alt+Shift+X | In game mouse mode, leaving full screen also frees the mouse and system keys. Click the picture to take them back. In desktop mouse mode the mouse was never trapped. Going to full screen captures the mouse. |
 | Minimize the stream | Ctrl+Alt+Shift+D | |
 | See the statistics (frame rate, delay) | Ctrl+Alt+Shift+S | Press again to hide them. |
 
@@ -53,7 +120,7 @@ While system keys stay on this PC, **Alt+F4** closes the stream window here.
 
 | You want to | Keys | Notes |
 |---|---|---|
-| Run a command set up on the host | Ctrl+Alt+Shift+R | Apollo or Apollo LTS only, with the **Server Command** permission. Then 1 to 9 picks, PgUp and PgDn change page, Esc closes. See [Apollo features](Apollo-Features#server-commands). |
+| Run a command set up on the host | Ctrl+Alt+Shift+R | Apollo or Apollo LTS only, with the **Server Command** permission. Opens that page of the menu. See [Apollo features](Apollo-Features#server-commands). |
 
 ## Controller
 
@@ -62,6 +129,7 @@ called LB and RB. Press **only** the buttons listed, all together.
 
 | You want to | Buttons | Notes |
 |---|---|---|
+| Open or close the menu | Select+L1+R1+Y | |
 | Leave the stream | Start+Select+L1+R1 | |
 | See or hide the statistics | Select+L1+R1+X | |
 | Use the controller as a mouse, or stop | Hold **Start** for about a second, then let go | Needs the setting **Enable mouse control with gamepads by holding the 'Start' button**. |
@@ -79,7 +147,8 @@ While the controller is a mouse:
 | D-pad | Scroll up, down, left and right |
 
 If **Swap A/B and X/Y gamepad buttons** is on, A and B trade places, and so do X and Y. This also applies to the
-shortcuts above.
+shortcuts above and the menu: it opens with Select+L1+R1+**X**, statistics are Select+L1+R1+**Y**, **B** chooses and
+**A** goes back.
 
 ## Keys the host handles
 
@@ -88,7 +157,7 @@ host needs to allow your keyboard.
 
 | You want to | Keys | Notes |
 |---|---|---|
-| See another monitor of the host | Ctrl+Alt+Shift+F1 to F12 | F1 is the first monitor, F2 the second, and so on. A number that is too high shows the last monitor. |
+| See another monitor of the host | Ctrl+Alt+Shift+F1 to F12 | F1 is the first monitor, F2 the second, and so on. A number that is too high shows the last monitor. The mouse follows, unless you turned that off in **Settings**. |
 | Show or hide the mouse pointer in the picture | Ctrl+Alt+Shift+N | |
 
 **Emergency stop.** Apollo LTS on Windows has an emergency shortcut, **off by default**. It works **only on the
@@ -103,11 +172,11 @@ stream and closes the game. Press it again within 5 seconds to turn all the host
   - Ctrl+Alt+Shift+**A** also **leaves the stream**.
   - Ctrl+Alt+Shift+**W** also frees the mouse.
   - Ctrl+Alt+Shift+**,** also switches the mouse mode.
-- In the server command list, press the number keys without Shift.
+- In the menu, press the number keys without Shift.
 
 ## A shortcut does nothing
 
-1. Click the stream window, then try again.
+1. Click the stream window, then try again. Or open the menu and look for the entry.
 2. Hold Ctrl, Alt and Shift **first**, then press the last key.
 3. Check the **Notes** column. Some need desktop mouse, a setting, an Apollo host or a permission
    ([how to give permissions](Pairing-and-First-Stream#apollo-and-apollo-lts-give-permissions)).
